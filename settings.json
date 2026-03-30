@@ -1,0 +1,9 @@
+{
+  "env": {
+    "OPENROUTER_API_KEY": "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",
+    "ANTHROPIC_BASE_URL": "https://openrouter.ai/api",
+    "ANTHROPIC_AUTH_TOKEN": "$OPENROUTER_API_KEY",
+    "ANTHROPIC_API_KEY": "",
+    "ANTHROPIC_MODEL": "anthropic/claude-3.5-sonnet"
+  }
+}
