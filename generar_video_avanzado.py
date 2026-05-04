@@ -430,7 +430,7 @@ class GeneradorVideoAvanzado:
             audios_paths.append(audio)
 
             # Crear slide
-            imagen_bg = imagenes_paths[i] if imagenes_paths[i] and usar_imagenes else None
+            imagen_bg = imagenes_paths[i] if usar_imagenes and i < len(imagenes_paths) and imagenes_paths[i] else None
             if imagen_bg:
                 print(f"   🎨 Creando slide con imagen...")
                 slide = self.crear_slide_con_imagen(
