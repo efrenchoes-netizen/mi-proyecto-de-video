@@ -1,0 +1,21 @@
+# Entornos virtuales
+.venv/
+env/
+venv/
+
+# Cache de media descargada
+.cache_media/
+
+# Videos generados
+videos_generados/
+*.mp4
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Configuracion local
+.env
+*.env
+settings_local.json
